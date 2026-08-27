@@ -41,5 +41,5 @@ Screenshots of the data-cleaning process and final output are included in this r
 
 **Ahmed Bashe Jama**
 
-* GitHub: https://github.com/ahmedbashejama
-* LinkedIn: [Add your LinkedIn profile link here]
+* GitHub: https://github.com/Eng-Ahmed60
+* LinkedIn: ahmedbashejama
