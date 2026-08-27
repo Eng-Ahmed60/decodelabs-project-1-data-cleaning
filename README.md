@@ -37,8 +37,3 @@ Through this project, I gained practical experience in data cleaning, data prepa
 
 Screenshots of the data-cleaning process and final output are included in this repository.
 
-
-📫 Connect with me:
-
-💼 LinkedIn: Ahmed Bashe Jama
-🐙 GitHub: Eng-Ahmed60
